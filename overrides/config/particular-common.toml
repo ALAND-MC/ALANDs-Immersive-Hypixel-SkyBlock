@@ -252,6 +252,8 @@
 			# Default: 1.0
 			# Range: 0.0 ~ 3.0
 			emberAmount = 1.0
+			#Extra blocks that give off embers like a campfire. Use a block id or a #tag. Blocks with a lit state only give off embers while lit. Example: "tfc:firepit", "#mymod:forges"
+			emberBlocks = []
 
 		[general.advancedSettings.rainbowSettings]
 			#How long a rainbow stays in the sky, in seconds

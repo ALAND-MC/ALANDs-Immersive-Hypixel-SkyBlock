@@ -2,7 +2,7 @@
   "Notes": [
     "Smoothness values are in %. Scrolling speed values are in pixels.",
     "0 % means animation off (no smoothness) and bigger values mean slower animation speed (high smoothness).",
-    "Press F3+T in a world to update the config.",
+    "Press F3+T to update the config.",
     "To access config ingame, use the mod modmenu."
   ],
   "Hotbar": {
@@ -31,6 +31,14 @@
     "Speed": 100.0,
     "Cursor Margin": 10.0,
     "Custom Cursor Update": true
+  },
+  "Touchpad": {
+    "Inertia Deceleration": 0.0,
+    "Inertia Stop Threshold": 0.005,
+    "Inertia Start Threshold": 0.05,
+    "Touchpad Threshold": 0.25,
+    "Touchpad Time Threshold": 0.02,
+    "Expect Merged Scroll Values": true
   },
   "Misc": {
     "Enable mask debug": false

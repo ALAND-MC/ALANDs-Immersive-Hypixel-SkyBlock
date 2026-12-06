@@ -40,6 +40,8 @@
 	hotbarItemAnimationsEnabled: true,
 	vanillaItemBobbing: false,
 	pickupAnimationsEnabled: true,
+	deathExplosionAnimationEnabled: true,
+	deathDebrisStaysOnScreen: true,
 	itemDropAnimationEnabled: false,
 	useAnimationsEnabled: true,
 	shrinkOutOnEmptyEnabled: true,

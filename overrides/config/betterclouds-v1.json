@@ -245,6 +245,7 @@
 	"samplingScale": 1.0,
 	"scaleFalloffMin": 0.25,
 	"fogRangeFactor": 1.0,
+	"fogDensityFactor": 1.0,
 	"fogEndFactor": 1.0,
 	"timeSource": "PLAYTIME",
 	"usePersistentBuffers": true,
@@ -253,15 +254,12 @@
 	"irisSupport": true,
 	"cloudOverride": true,
 	"useIrisFBO": true,
-	"renderer": "BLAZE3D",
 	"selectedPreset": 0,
 	"selectedNoisePreset": 0,
-	"useFallbacks": false,
 	"enabledDimensions": [
 		"minecraft:overworld",
 		"bigglobe:overworld",
 		"me:middle_earth_type"
 	],
-	"gpuIncompatibleMessageEnabled": true,
 	"cloudsDisabledMessageEnabled": true
 }
