@@ -5,9 +5,7 @@ What sets this modpack apart from others:
 * Includes a ton of immersive client-side mods that enhance visuals and gameplay
 * Pre-configured mods with all the necessary features without having 20 obtrusive overlays
 * Ready-to-go command macros/keybinds for essential warps and menus
-* Fully open source with frequent updates for relevant versions
-* Expressive animations for players and mobs that make the world come alive
-* 80 unique player emotes to enhance social interactions and fun moments with friends
+* Fully open source with frequent updates for latest versions
 * Optional resource packs that enhance the general experience
 
 Release Trailer: https://www.youtube.com/watch?v=dFxnLV_oAAI
@@ -25,13 +23,11 @@ Installation Guide:
 
 TIP 1: For Prism users, make sure you select the correct Java version and dedicate at least 4GB of RAM.
 
-TIP 2: Type /firmament macros to open the command macros/keybinds. These run commands for Hypixel SkyBlock such as warps and menus.
+TIP 2: Type /skyocean keybinds to open the command macros/keybinds. These run commands for Hypixel SkyBlock such as warps and menus.
 
 TIP 3: Tap Right Ctrl to open the weather and time control menu, and tap Right Shift to open the emote wheel.
 
-TIP 4: If you use the Hypixel+ resource pack, then put this inside the JVM arguments field: -Xss4M
-
-TIP 5: Don't like a certain mod/feature/resource pack? Just delete/configure it however you like!
+TIP 4: Don't like a certain mod/feature/resource pack? Just delete/configure it however you like!
 
 ⭐️ Credits
 
