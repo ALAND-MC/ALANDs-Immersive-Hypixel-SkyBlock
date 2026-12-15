@@ -10,6 +10,7 @@
   "nativeAnimatedCursors": true,
   "legacyMode": true,
   "showHotspotGuide": true,
+  "resetOnResourceChange": true,
   "remapStandardCursors": true,
   "workarounds": true,
   "global": {
